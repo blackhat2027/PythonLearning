@@ -1,0 +1,183 @@
+{
+  "framework": "SCALED",
+  "project": {
+    "title": "Tamil Nadu - A Civilization Beyond Time",
+    "objective": "Create a visually spectacular representation of Tamil Nadu's ancient civilisation, cultural identity, traditions, language, arts, spirituality and agricultural heritage.",
+    "image_type": "Cinematic cultural heritage masterpiece",
+    "aspect_ratio": "16:9",
+    "resolution": "8K Ultra HD"
+  },
+  "S": {
+    "name": "Subject",
+    "description": "Tamil Nadu's Yogic identity and living heritage.",
+    "primary_subjects": [
+      "Ancient Tamil Yogis",
+      "Tamil Sounds relating to vibrations and resonance",
+      "Traditional Tamil people with psychic powers",
+      "Bodhi dharman and meditation",
+      "Adhi Yogi and Siddhar traditions",
+    ],
+    "cultural_representations": [
+      {
+        "element": "Jallikattu",
+        "details": "A magnificent Kangayam bull representing Tamil bravery, accompanied by traditional Jallikattu participants."
+      },
+      {
+        "element": "Traditional Tamil Women",
+        "details": "Women wearing colourful Pavadai Dhavani half sarees, traditional gold jewellery, jasmine flowers and braided hairstyles."
+      },
+      {
+        "element": "Tamil Language",
+        "details": "The Tamil word 'தமிழ்' displayed prominently in elegant ancient Tamil-inspired typography."
+      },
+      {
+        "element": "Kalaripayattu",
+        "details": "Martial arts practitioners demonstrating traditional Kalaripayattu movements, representing South Indian martial heritage."
+      },
+      {
+        "element": "Yoga",
+        "details": "A practitioner performing traditional yoga against a serene temple and mountain backdrop."
+      },
+      {
+        "element": "Agriculture",
+        "details": "Tamil farmers cultivating green paddy fields, harvesting rice and celebrating the agricultural heritage of the Cauvery delta."
+      },
+      {
+        "element": "Bharatanatyam",
+        "details": "A classical dancer performing an expressive Bharatanatyam pose with authentic traditional costume and temple jewellery."
+      },
+      {
+        "element": "Traditional Music",
+        "details": "Folk artists performing with Parai, Thavil and Nadaswaram."
+      },
+      {
+        "element": "Pongal",
+        "details": "Traditional Pongal celebrations with overflowing clay pots, sugarcane, turmeric and festive decorations."
+      }
+    ]
+  },
+  "C": {
+    "name": "Composition",
+    "layout": "A grand, interconnected panoramic composition with a central visual anchor and surrounding cultural scenes.",
+    "visual_hierarchy": {
+      "centre": "The Tamil word 'தமிழ்' integrated into a magnificent ancient Dravidian temple backdrop.",
+      "foreground_left": "Jallikattu bull and traditional participants.",
+      "foreground_right": "Women in colourful half sarees and a Bharatanatyam dancer.",
+      "middle_left": "Traditional Tamil farmers working in lush paddy fields.",
+      "middle_right": "Kalaripayattu martial artists demonstrating traditional movements.",
+      "background_left": "Ancient Tamil temple sculptures and palm-leaf manuscripts.",
+      "background_right": "A peaceful yoga practitioner, mountains and coconut trees.",
+      "lower_section": "Pongal celebrations, traditional musical instruments and village life."
+    },
+    "integration": "All elements must merge naturally into a unified cultural landscape, avoiding a disconnected collage appearance."
+  },
+  "A": {
+    "name": "Art Direction",
+    "visual_style": "Hyper-realistic cinematic photography combined with sophisticated historical digital illustration.",
+    "inspiration": [
+      "Ancient Chola civilisation",
+      "Sangam literature",
+      "Dravidian temple architecture",
+      "Traditional Tamil village life",
+      "Tamil classical and folk arts"
+    ],
+    "colour_palette": [
+      "Temple gold",
+      "Deep maroon",
+      "Turmeric yellow",
+      "Silk red",
+      "Peacock blue",
+      "Paddy field green",
+      "Earth brown"
+    ],
+    "lighting": "Dramatic golden-hour sunlight with volumetric rays and realistic shadows.",
+    "texture": "Intricate stone carvings, authentic silk textures, natural skin tones and realistic agricultural landscapes."
+  },
+  "L": {
+    "name": "Location and Landscape",
+    "geographical_identity": "Tamil Nadu, India.",
+    "locations_to_inspire_visuals": [
+      {
+        "location": "Thanjavur",
+        "representation": "Brihadeeswarar Temple and Chola architectural heritage."
+      },
+      {
+        "location": "Madurai",
+        "representation": "Meenakshi Amman Temple and traditional Tamil culture."
+      },
+      {
+        "location": "Alanganallur",
+        "representation": "Traditional Jallikattu heritage."
+      },
+      {
+        "location": "Cauvery Delta",
+        "representation": "Vibrant paddy fields and agricultural communities."
+      },
+      {
+        "location": "Western Ghats",
+        "representation": "Mountain landscapes, natural beauty and traditional yoga."
+      }
+    ],
+    "environment": "A harmonious combination of temples, villages, agricultural land, mountains, coconut plantations and traditional streets."
+  },
+  "E": {
+    "name": "Emotional Narrative",
+    "intended_emotions": [
+      "Tamil pride",
+      "Cultural belonging",
+      "Bravery",
+      "Grace",
+      "Spirituality",
+      "Unity",
+      "Respect for ancestors",
+      "Connection with nature"
+    ],
+    "story": "Showcase a civilisation that has preserved its language, traditions, courage, knowledge, spirituality and cultural identity across generations.",
+    "tagline": "தமிழ் - மொழி, பண்பாடு, வீரம், மரபு."
+  },
+  "D": {
+    "name": "Detail and Rendering",
+    "rendering_requirements": [
+      "Ultra-realistic human anatomy and facial expressions.",
+      "Authentic Tamil traditional clothing and jewellery.",
+      "Accurate Dravidian architectural details.",
+      "Realistic Kangayam and Pulikulam cattle breeds.",
+      "Detailed Tamil inscriptions and traditional manuscripts.",
+      "Natural agricultural landscapes.",
+      "Accurate Bharatanatyam hand gestures and postures.",
+      "Culturally respectful depiction of martial arts and yoga.",
+      "Correct Tamil typography without spelling errors."
+    ],
+    "quality": "Professional cinematic production, high dynamic range, fine textures, sharp focal subjects and realistic depth of field."
+  },
+  "NEGATIVE_PROMPT": [
+    "North Indian cultural stereotypes",
+    "Incorrect Tamil script",
+    "Incorrect traditional half saree designs",
+    "Unrelated cultural symbols",
+    "Modern western clothing",
+    "Distorted human anatomy",
+    "Unrealistic temple architecture",
+    "Excessive visual clutter",
+    "Cartoon effects",
+    "Artificial-looking faces",
+    "Watermarks",
+    "Random text",
+    "Poor lighting",
+    "Low resolution"
+  ],
+  "FINAL_OUTPUT": {
+    "format": "Single unified panoramic artwork",
+    "orientation": "Landscape",
+    "aspect_ratio": "16:9",
+    "visual_priority": "Tamil identity and Dravidian civilisation",
+    "intended_usage": [
+      "Tamil cultural heritage poster",
+      "Digital artwork",
+      "Presentation cover",
+      "Cultural exhibition",
+      "Social media banner"
+    ],
+    "success_criteria": "The viewer should immediately recognise the artwork as a celebration of Tamil Nadu's unique cultural identity, heritage, language and traditions."
+  }
+}
