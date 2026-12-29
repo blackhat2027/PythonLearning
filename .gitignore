@@ -1,44 +1,205 @@
 
-# Python cache files
+# ==================================
+# Python
+# ==================================
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
 
-# Virtual environments
+# ==================================
+# Virtual Environments
+# ==================================
 .venv/
 venv/
 env/
 ENV/
+.python-version
 
-# Environment variables and secrets
+# ==================================
+# Environment Variables and Secrets
+# ==================================
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+secrets.toml
 
-# IDE settings
-.vscode/
-.idea/
+# ==================================
+# Jupyter Notebook
+# ==================================
+.ipynb_checkpoints/
+*.ipynb
 
-# Distribution and build files
-build/
-dist/
-*.egg-info/
+# ==================================
+# Streamlit
+# ==================================
+.streamlit/secrets.toml
 
-# Testing and coverage
+# ==================================
+# Testing and Coverage
+# ==================================
 .pytest_cache/
 .coverage
 htmlcov/
+.tox/
+.nox/
 
-# Jupyter Notebook
-.ipynb_checkpoints/
+# ==================================
+# Build and Distribution
+# ==================================
+build/
+dist/
+*.egg-info/
+wheels/
 
-# Logs
-*.log
+# ==================================
+# IDE and Editors
+# ==================================
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Operating system files
+# ==================================
+# Operating System Files
+# ==================================
 .DS_Store
 Thumbs.db
+Desktop.ini
 
-# Temporary files
+# ==================================
+# Logs and Temporary Files
+# ==================================
+*.log
 *.tmp
 *.bak
+temp/
+tmp/
+
+# ==================================
+# Generated Databases and Indexes
+# ==================================
+*.db
+*.sqlite
+*.sqlite3
+faiss_index/
+
+# ==================================
+# Python Type Checking
+# ==================================
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ==================================
+# Local Model and Cache Files
+# ==================================
+.cache/
+models/
+
+# ==================================
+# Python
+# ==================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ==================================
+# Virtual Environments
+# ==================================
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ==================================
+# Environment Variables and Secrets
+# ==================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+
+# ==================================
+# Jupyter Notebook
+# ==================================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==================================
+# Streamlit
+# ==================================
+.streamlit/secrets.toml
+
+# ==================================
+# Testing and Coverage
+# ==================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==================================
+# Build and Distribution
+# ==================================
+build/
+dist/
+*.egg-info/
+wheels/
+
+# ==================================
+# IDE and Editors
+# ==================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==================================
+# Operating System Files
+# ==================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==================================
+# Logs and Temporary Files
+# ==================================
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
+
+# ==================================
+# Generated Databases and Indexes
+# ==================================
+*.db
+*.sqlite
+*.sqlite3
+faiss_index/
+
+# ==================================
+# Python Type Checking
+# ==================================
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ==================================
+# Local Model and Cache Files
+# ==================================
+.cache/
+models/
+
