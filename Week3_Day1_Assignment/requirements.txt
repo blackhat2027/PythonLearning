@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+pandas
+python-dotenv
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+faiss-cpu
+pypdf
+streamlit
